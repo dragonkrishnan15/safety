@@ -1,0 +1,31 @@
+name: Anti-Slop Engine CI & Deterministic Quality Gate
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  audit:
+    name: Audit & Cross-Platform Verification
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        node-version: [18.x, 20.x]
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Verify CLI Help
+        run: node bin/anti-slop.js help
+
+      - name: Audit Clean Test Fixtures
+        run: node bin/anti-slop.js scan tests/fixtures/clean-sample.html

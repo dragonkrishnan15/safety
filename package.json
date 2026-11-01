@@ -1,0 +1,44 @@
+{
+  "name": "anti-slop-design",
+  "version": "3.2.0",
+  "description": "Universal Anti-Slop Interface Craft, Cognitive Scaffolding, R-01..R-40 Invariants, Liveliness Dials & Autonomous MCP Engine for AI Coding Agents",
+  "main": "bin/anti-slop.js",
+  "bin": {
+    "anti-slop": "./bin/anti-slop.js",
+    "anti-slop-design": "./bin/anti-slop.js",
+    "unslop": "./bin/anti-slop.js",
+    "anti-slop-mcp": "./bin/anti-slop-mcp.js"
+  },
+  "scripts": {
+    "test": "node bin/anti-slop.js scan tests/fixtures/clean-sample.html",
+    "scan": "node bin/anti-slop.js scan",
+    "fix": "node bin/anti-slop.js fix",
+    "score": "node bin/anti-slop.js score",
+    "audit": "node bin/anti-slop.js audit",
+    "mcp": "node bin/anti-slop-mcp.js",
+    "install-agent": "node bin/install.js"
+  },
+  "keywords": [
+    "anti-slop",
+    "frontend-craft",
+    "superfuture-review",
+    "mcp-server",
+    "claude-code",
+    "cursor-rules",
+    "ai-design",
+    "design-system",
+    "oklch",
+    "gestalt-ui",
+    "clean-code",
+    "antigravity"
+  ],
+  "author": "Anti-Slop Craft Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/anti-slop-design.git"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "anti-slop-design",
+  "version": "3.2.0",
+  "displayName": "Anti-Slop Design & Craft Engine",
+  "description": "Universal interface craft, cognitive scaffolding, R-01..R-40 Invariants, Liveliness Dials & Autonomous MCP Engine for AI coding agents.",
+  "author": {
+    "name": "Anti-Slop Craft Community",
+    "url": "https://github.com/your-username/anti-slop-design"
+  },
+  "homepage": "https://github.com/your-username/anti-slop-design",
+  "repository": "https://github.com/your-username/anti-slop-design",
+  "license": "MIT",
+  "keywords": [
+    "anti-slop",
+    "design",
+    "frontend",
+    "ui",
+    "oklch",
+    "gestalt",
+    "web-design",
+    "craft",
+    "superfuture-review",
+    "mcp"
+  ],
+  "skills": [
+    {
+      "name": "anti-slop-design",
+      "path": "SKILL.md",
+      "description": "Universal Anti-Slop Interface Craft, Cognitive Scaffolding, R-01..R-40 Invariants, Liveliness Dials & Autonomous Remediation Engine."
+    }
+  ],
+  "commands": [
+    {
+      "name": "/audit-design",
+      "description": "Execute high-profundity 10-dimension senior design review (Superfuture rubric) with ranked findings and actionable fixes.",
+      "handler": "node ./bin/anti-slop.js audit"
+    },
+    {
+      "name": "/unslop",
+      "description": "Scan and auto-fix AI slop tells in the current project.",
+      "handler": "node ./bin/anti-slop.js fix"
+    },
+    {
+      "name": "/anti-slop-scan",
+      "description": "Deterministic AST/regex audit of frontend code.",
+      "handler": "node ./bin/anti-slop.js scan"
+    },
+    {
+      "name": "/anti-slop-init",
+      "description": "Initialize durable DESIGN.md and PRODUCT.md governance files.",
+      "handler": "node ./bin/anti-slop.js init"
+    },
+    {
+      "name": "/anti-slop-score",
+      "description": "Compute design system token discipline and entropy scorecard.",
+      "handler": "node ./bin/anti-slop.js score"
+    }
+  ]
+}

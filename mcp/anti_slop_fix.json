@@ -1,0 +1,1 @@
+{"name":"anti_slop_fix","description":"Automatically remediates mechanical AI slop tells in-place on target code (cleans #6366f1, enforces 16px body font floor, injects missing :focus-visible rings per R-32).","parameters":{"properties":{"target":{"description":"Target directory or file path to auto-remediate.","type":"string"}},"required":["target"],"type":"object"}}
