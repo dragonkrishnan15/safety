@@ -65,16 +65,16 @@ You can run and install directly from your GitHub repository:
 
 ```bash
 # 1-Line Universal Installer directly from GitHub
-npx github:<your-username>/anti-slop-design install
+npx github:dragonkrishnan15/safety install
 ```
 
 #### In-Chat Prompt for ANY AI Agent (Antigravity, Claude, Cursor, Windsurf)
 Simply prompt your AI agent during chat:
-> *"Install and activate the Anti-Slop Interface Craft skill and MCP server from https://github.com/<your-username>/anti-slop-design"*
+> *"Install and activate the Anti-Slop Interface Craft skill and MCP server from https://github.com/dragonkrishnan15/safety"*
 
 Or instruct your agent to run:
 ```bash
-git clone https://github.com/<your-username>/anti-slop-design.git ~/.gemini/config/skills/anti-slop-design && node ~/.gemini/config/skills/anti-slop-design/bin/install.js
+git clone https://github.com/dragonkrishnan15/safety.git ~/.gemini/config/skills/anti-slop-design && node ~/.gemini/config/skills/anti-slop-design/bin/install.js
 ```
 
 ### Option 2: Via NPM Registry
@@ -103,7 +103,7 @@ The built-in MCP server (`bin/anti-slop-mcp.js`) runs natively over `stdio` with
   "mcpServers": {
     "anti-slop-design": {
       "command": "npx",
-      "args": ["-y", "github:<your-username>/anti-slop-design", "mcp"]
+      "args": ["-y", "github:dragonkrishnan15/safety", "mcp"]
     }
   }
 }
@@ -125,7 +125,7 @@ The built-in MCP server (`bin/anti-slop-mcp.js`) runs natively over `stdio` with
 In Cursor Settings -> Features -> MCP -> Add New MCP Server:
 - **Name**: `anti-slop-design`
 - **Type**: `command`
-- **Command**: `npx -y github:<your-username>/anti-slop-design mcp`
+- **Command**: `npx -y github:dragonkrishnan15/safety mcp`
 
 ### Antigravity (`~/.gemini/config/mcp_config.json`)
 ```json

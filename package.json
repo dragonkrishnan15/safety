@@ -36,7 +36,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/anti-slop-design.git"
+    "url": "https://github.com/dragonkrishnan15/safety.git"
   },
   "engines": {
     "node": ">=16.0.0"
